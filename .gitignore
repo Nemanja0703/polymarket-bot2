@@ -1,0 +1,25 @@
+# Environment variables (sensitive - never commit)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+env/
+
+# Database files
+db/*.db
+db/*.db-shm
+db/*.db-wal
+
+# Logs
+logs/*.log
+
+# Misc
+.DS_Store
+*.egg-info/
+dist/
+build/
+{shared,discovery,data,intelligence,paper_trader}
